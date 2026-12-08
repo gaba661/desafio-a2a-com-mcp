@@ -1,0 +1,10 @@
+[project]
+name = "agente-central-de-salas"
+version = "1.0.0"
+description = "Agente A2A v1.0 (JSON-RPC) que e host MCP por dentro"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx==0.29.0",
+    "starlette==1.10.0",
+    "uvicorn==0.56.0",
+]

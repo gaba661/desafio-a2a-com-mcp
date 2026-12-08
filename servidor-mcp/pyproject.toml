@@ -1,0 +1,16 @@
+[project]
+name = "servidor-mcp-central-de-salas"
+version = "1.0.0"
+description = "Servidor MCP (Streamable HTTP, revisao 2026-07-28) da Central de Salas"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp==2.3.0",
+    "pydantic==2.14.4",
+    "uvicorn==0.56.0",
+]
+
+[dependency-groups]
+dev = ["pytest==9.2.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
